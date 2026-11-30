@@ -21,6 +21,4 @@ def test_post_token_using_invalid_email():
         "password": "r1zk1mp12345!"
     }
     response = requests.post(f"{base_url}tokens",params=params)
-    print(response.status_code)
-    print(response.text)
     assert response.status_code == 401
